@@ -1,0 +1,98 @@
+{
+  "S01": {
+    "concepts": {
+      "Fractions": {
+        "mastery_score": 0.0,
+        "total_attempts": 3,
+        "correct_attempts": 1,
+        "identified_misconceptions": [
+          "Added numerators and denominators separately",
+          "Added numerators and denominators separately"
+        ],
+        "explanations": [
+          "Student ignored the need for a common denominator when adding/subtracting fractions.",
+          "Student ignored the need for a common denominator when adding/subtracting fractions."
+        ],
+        "remediation_hints": [
+          "Use fraction bar diagrams to build intuition for equivalent fractions."
+        ],
+        "mastery_band": "Urgent Intervention"
+      }
+    }
+  },
+  "S02": {
+    "concepts": {
+      "Kinematics": {
+        "mastery_score": 35.0,
+        "total_attempts": 2,
+        "correct_attempts": 1,
+        "identified_misconceptions": [
+          "Forgot to apply the full kinematic formula"
+        ],
+        "explanations": [
+          "Student used only part of the formula, likely substituting incorrectly."
+        ],
+        "remediation_hints": [
+          "Practice formula substitution with dimensional-analysis checks."
+        ],
+        "mastery_band": "Urgent Intervention"
+      },
+      "Newton's Laws": {
+        "mastery_score": 0.0,
+        "total_attempts": 1,
+        "correct_attempts": 0,
+        "identified_misconceptions": [
+          "Added mass and acceleration instead of multiplying"
+        ],
+        "explanations": [
+          "Student confused the F=ma relationship, treating it as addition."
+        ],
+        "remediation_hints": [
+          "Demonstrate F=ma with real objects on a friction-less surface simulation."
+        ],
+        "mastery_band": "Urgent Intervention"
+      }
+    }
+  },
+  "S03": {
+    "concepts": {
+      "Algebra": {
+        "mastery_score": 3.3,
+        "total_attempts": 3,
+        "correct_attempts": 1,
+        "identified_misconceptions": [
+          "Incorrect inverse operation when isolating variable",
+          "Failed to distribute the coefficient correctly"
+        ],
+        "explanations": [
+          "Student applied an operation to only one side of the equation.",
+          "Student did not multiply all terms inside the parentheses."
+        ],
+        "remediation_hints": [
+          "Use the area model of multiplication to illustrate distribution.",
+          "Reinforce the 'balance model': whatever you do to one side, do to the other."
+        ],
+        "mastery_band": "Urgent Intervention"
+      }
+    }
+  },
+  "S04": {
+    "concepts": {
+      "Kinematics": {
+        "mastery_score": 0.0,
+        "total_attempts": 1,
+        "correct_attempts": 0,
+        "identified_misconceptions": [
+          "Forgot to apply the full kinematic formula"
+        ],
+        "explanations": [
+          "Student used only part of the formula, likely substituting incorrectly."
+        ],
+        "remediation_hints": [
+          "Practice formula substitution with dimensional-analysis checks."
+        ],
+        "mastery_band": "Urgent Intervention"
+      }
+    }
+  }
+}
